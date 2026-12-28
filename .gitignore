@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Rendered outputs & large media
+*.mp4
+*.wav
+*_silent.mp4
+*_score.wav
+
+# OS files
+.DS_Store
+Thumbs.db
